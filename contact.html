@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <h2>MyBlog</h2>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="post.html">Blog</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</div>
+
+<main class="container">
+  <section class="hero hero-small">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h1>Let's connect</h1>
+      <p>Have a question or want to collaborate? Drop a message below and I’ll get back to you soon.</p>
+    </div>
+  </section>
+
+  <section class="content-card contact-card">
+    <h2>Send a message</h2>
+    <form onsubmit="sendMessage(); return false;">
+      <label for="name">Name</label>
+      <input id="name" type="text" placeholder="Your Name" required>
+
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="Your Email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" placeholder="Your Message" rows="6" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
